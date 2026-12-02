@@ -1,0 +1,114 @@
+{
+  "groups": [
+    {
+      "label": "Methods",
+      "tags": [
+        {
+          "id": "learning",
+          "label": "Learning",
+          "description": "Neural solvers, reinforcement learning, learned surrogates, statistical inference, and demand learning."
+        },
+        {
+          "id": "llm",
+          "label": "LLM",
+          "description": "LLMs generating or improving algorithms, formulations, and heuristics. Using a language model as an experimental application alone does not qualify."
+        },
+        {
+          "id": "mathprog",
+          "label": "MathProg",
+          "description": "Substantive mathematical formulations, cutting planes, decomposition, Lagrangian relaxation, and exact solution algorithms."
+        },
+        {
+          "id": "heuristics",
+          "label": "Heuristics",
+          "description": "Genetic algorithms, neighborhood search, local search, and dedicated heuristic algorithms."
+        },
+        {
+          "id": "bilevel",
+          "label": "Bilevel",
+          "description": "Leader-follower optimization, pessimistic formulations, and optimization with equilibrium constraints. Sequential stages alone do not qualify."
+        },
+        {
+          "id": "uncertainty",
+          "label": "Risk",
+          "description": "Robust and stochastic optimization, explicit risk measures, and risk-averse decision models. Empirical algorithm robustness alone does not qualify."
+        },
+        {
+          "id": "games",
+          "label": "Games",
+          "description": "Equilibrium, auctions, matching, bargaining, and strategic contracting."
+        },
+        {
+          "id": "quantum",
+          "label": "Quantum",
+          "description": "Quantum optimization algorithms and quantum circuit synthesis. This describes the subject and does not imply quantum-hardware execution."
+        }
+      ]
+    },
+    {
+      "label": "Applications",
+      "tags": [
+        {
+          "id": "routing",
+          "label": "Routing",
+          "description": "Vehicle-route and path optimization, including TSP, VRP, pickup-and-delivery, arc routing, shortest paths, and integrated location-routing models. General logistics, freight economics, supply-chain flows, and traffic assignment alone do not qualify."
+        },
+        {
+          "id": "location-network",
+          "label": "Design",
+          "description": "Facility placement, infrastructure deployment, network restrictions, and network configuration. Routing on a fixed network alone does not qualify."
+        },
+        {
+          "id": "scheduling",
+          "label": "Scheduling",
+          "description": "Machine scheduling, fleet timetabling, and explicit task scheduling or coordination."
+        },
+        {
+          "id": "air-mobility",
+          "label": "Drones",
+          "description": "Truck-drone systems, drone delivery and inspection, and urban air mobility."
+        },
+        {
+          "id": "shared-mobility",
+          "label": "Mobility",
+          "description": "Vehicle sharing, rebalancing, autonomous fleets, and fractional ownership."
+        },
+        {
+          "id": "ev",
+          "label": "EV",
+          "description": "Electric-vehicle operations, charging infrastructure, charging feasibility, and charging decisions."
+        },
+        {
+          "id": "energy",
+          "label": "Energy",
+          "description": "Energy markets, demand response, energy trading, storage, and power-system operations."
+        },
+        {
+          "id": "traffic",
+          "label": "Traffic",
+          "description": "Traffic assignment, congestion, route choice, bounded rationality, and activity-travel patterns."
+        },
+        {
+          "id": "hazmat",
+          "label": "Hazmat",
+          "description": "Hazardous-material transportation, hazardous waste, exposure risk, and response planning."
+        },
+        {
+          "id": "pricing",
+          "label": "Pricing",
+          "description": "Dynamic pricing, revenue optimization, toll setting, contract pricing, and valuation."
+        },
+        {
+          "id": "advertisement",
+          "label": "Ads",
+          "description": "Advertising allocation, targeting, publisher operations, and advertising contracts."
+        },
+        {
+          "id": "public-environment",
+          "label": "Social Good",
+          "description": "Substantive food-access, healthcare, humanitarian-response, conservation, or equitable public-service objectives."
+        }
+      ]
+    }
+  ]
+}
